@@ -1,10 +1,12 @@
 /node_modules
 /vendor
+/bin
 /dist/css
 /dist/js
 /dist/main.html
 
 /configuration.php
+/private/config.json
 
 /tests/backend/coverage
 /tests/backend/tmp/repository/*
@@ -30,3 +32,9 @@ tags
 *.njsproj
 *.sln
 *.sw*
+.phpactor/
+.phpactor.json
+
+# PHP CS Fixer configuration
+/.php-cs-fixer.cache
+/.php-cs-fixer.php

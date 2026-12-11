@@ -2,6 +2,77 @@
 
 ## Upcoming...
 
+## 7.16.9 - 2026-11-04
+* Add floating tags tracking the latest stable 7.x release
+
+## 7.16.8 - 2026-09-27
+* Security fix for Critical PHP Vulnerabilities CVE-2026-109618 & CVE-2026-109619 (PHP2Shell) affecting FileGator Docker Image.
+* Security fix for [GHSA-33r5-wp7h-gc72](https://github.com/filegator/filegator/security/advisories/GHSA-c2f4-g7pq-3p3f)
+* Related issue https://github.com/filegator/filegator/issues/615
+* If you are using filegator's docker image then update now.
+* Update dependencies, set composer to  block-insecure=false so this can pass on github actions and build a fixed image (TODO: upgrade Flysystem)
+
+## 7.16.7 - 2026-09-27
+* Invalid release, github action failed
+
+## 7.16.6 - 2026-09-27
+* Invalid release, github action failed
+
+## 7.16.4 - 2026-09-20
+* Security fix: path traversal in escapeDots filter
+* Add Azerbaijani translation (#611)
+
+## 7.16.3 - 2026-09-14
+* Add an toast on failures (see #606)
+
+## 7.16.2 - 2026-09-07
+## 7.16.1 - 2026-09-07
+* Fix docker image and ci/cd pipeline
+
+## 7.16.0 - 2026-09-07
+* Security fix: the LDAP adapter now regenerates the session id on login and revalidates the session user against the directory on each request, reported by Yulio Valdes (https://github.com/Yunnn-Yulio).
+* Update php-cs-fixer and align php code style
+
+## 7.15.1 - 2026-08-13
+* LDAP security fix (https://github.com/filegator/filegator/security/advisories/GHSA-h3qf-hr78-8c64)
+* nosniff headers added to protect inline downloads
+
+## 7.15.0 - 2026-08-13
+* Security fix: batch download archives are now bound to the session that created them, reported by Yulio Valdes (https://github.com/Yunnn-Yulio).
+* Security fix: uploads can no longer reach another user's temporary files via the chunk filename, reported by Yulio Valdes (https://github.com/Yunnn-Yulio).
+* Fix unreadable .box text in dark theme, thanks @TowyTowy (see #589)
+* Add Danish translation (see #590)
+* Open the folder itself when selecting a folder search result (see #591 by @TowyTowy)
+
+## 7.14.3 - 2026-05-22
+* Added upload speed metric to the bottom pane, thanks @NikhilC2209 (see #581)
+* Unhandled exceptions logged to stdout and shown as generic internal server errors
+* Better Dockerfile.dev for local development - install dependencies and run as non-root
+
+## 7.14.2 - 2026-05-18
+* Security fix: validate permission bits when using chmod, reported by Abdul Moiz (https://github.com/moizxsec).
+
+## 7.14.1 - 2026-05-18
+* Fixed broken guest upload (see #583)
+
+## 7.14.0 - 2026-04-18
+* Reworked bottom pane for file uploads by @NikhilC2209 (see #580)
+
+## 7.13.5 - 2026-04-13
+* Security fix, see #579, thanks @NikhilC2209 for reporting
+
+## 7.13.4 - 2026-03-03
+* Session fixation fixed by regenerating session on login
+
+## 7.13.3 - 2026-01-19
+* Update Dockerfile to use node 22
+
+## 7.13.2 - 2026-01-19
+* Fix cicd pipeline, use ubuntu-22 for ci-dockerhub build
+
+## 7.13.1 - 2026-01-19
+* Prevent deletion of guest user in deleteUser method
+
 ## 7.13.0 - 2024-02-25
 * Added a column to display chmod permissions (see #522)
 * Extract app theme SCSS to external files (see #524)

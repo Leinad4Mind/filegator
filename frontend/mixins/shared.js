@@ -35,6 +35,8 @@ import portuguese_br from '../translations/portuguese_br'
 import persian from '../translations/persian'
 import estonian from '../translations/estonian'
 import ukrainian from '../translations/ukrainian'
+import danish from '../translations/danish'
+import azerbaijani from '../translations/azerbaijani'
 
 const funcs = {
   methods: {
@@ -78,6 +80,8 @@ const funcs = {
         'persian': persian,
         'estonian': estonian,
         'ukrainian': ukrainian,
+        'danish': danish,
+        'azerbaijani': azerbaijani,
       }
 
       let language = store.state.config.language
